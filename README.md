@@ -2,6 +2,35 @@
 
 Language: **English** | [Chinese (CN)](README.cn.md)
 
+> ### About this fork
+>
+> This is my copy of **RuMampu**, our final-year project for FIT5120 (Monash University, 2026),
+> built by team TM16 "Cendol Compiler". The original repository is
+> [ttan0145/RuMampu](https://github.com/ttan0145/RuMampu). The full commit history is kept, so every
+> teammate's work stays credited to them.
+>
+> **Live app:** [rumampu-frontend.vercel.app](https://rumampu-frontend.vercel.app/)
+>
+> **My role:** frontend lead (Expo React Native + TypeScript), with backend work where my features
+> needed it. 99 of the project's 334 commits, August to October 2026.
+>
+> **Epics I owned**
+>
+> - **Epic 6, AI insights and alerts:** receipt scanning, the Ask Ruma assistant (Groq LLM; the app
+>   sends its on-screen labels so replies use the user's language and the app's own terms), and bill
+>   reminders.
+> - **Epic 9, voice quick entry:** the "Say an entry" card, which turns a spoken sentence into income,
+>   expense or bill entries the user confirms before anything is saved.
+> - **Epic 10, saving plan and gamified progress:** the saving plan (target spread over a chosen
+>   horizon) and the village game that grows as the user saves.
+> - **Epic 11, market context:** "What homes cost here", a street map with district outlines for all
+>   16 states built from DOSM boundaries, and "Where my price fits", which serves an ML price-range
+>   model through three Django endpoints.
+>
+> **Also:** the full UI rebuild to the final prototype in English, Malay and Chinese, the guided
+> tour, the Learn module, Playwright acceptance tests with a screenshot per acceptance criterion,
+> property-based integrity tests, and trimming the backend bundle to fit Vercel's size limit.
+
 RuMampu helps Malaysians with irregular income understand housing-payment pressure using their actual monthly financial records. It explains the result; it is not a lender, credit-scoring tool, or predictor of loan approval.
 
 ## Current status
