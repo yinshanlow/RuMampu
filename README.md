@@ -31,6 +31,25 @@ Language: **English** | [Chinese (CN)](README.cn.md)
 > tour, the Learn module, Playwright acceptance tests with a screenshot per acceptance criterion,
 > property-based integrity tests, and trimming the backend bundle to fit Vercel's size limit.
 
+### 📱 A look at the app
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="docs/showcase/stress-test-result.png" width="240" alt="Stress test: which recorded months a home would have run short"><br><sub><b>Stress test:</b> which recorded months a home would have run short</sub></td>
+<td align="center" width="33%"><img src="docs/showcase/ask-ruma.png" width="240" alt="Ask Ruma: AI assistant that answers only from your own numbers"><br><sub><b>Ask Ruma:</b> AI assistant that answers only from your own numbers</sub></td>
+<td align="center" width="33%"><img src="docs/showcase/voice-entry.png" width="240" alt="Say it: voice entry, confirmed before anything is saved"><br><sub><b>Say it:</b> voice entry, confirmed before anything is saved</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="docs/showcase/house-price-map.png" width="240" alt="House costs: district map built from DOSM boundaries"><br><sub><b>House costs:</b> district map built from DOSM boundaries</sub></td>
+<td align="center" width="33%"><img src="docs/showcase/where-my-price-fits.png" width="240" alt="Where my price fits: ML price-range model by area and home type"><br><sub><b>Where my price fits:</b> ML price-range model by area and home type</sub></td>
+<td align="center" width="33%"><img src="docs/showcase/saving-village.png" width="240" alt="Saving village: the village grows as you save"><br><sub><b>Saving village:</b> the village grows as you save</sub></td>
+</tr>
+</table>
+
+<sub>Screens captured from the app in guest mode with sample data.</sub>
+
+---
+
 RuMampu helps Malaysians with irregular income understand housing-payment pressure using their actual monthly financial records. It explains the result; it is not a lender, credit-scoring tool, or predictor of loan approval.
 
 ## Current status
